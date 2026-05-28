@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #2b2b2b;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* CONTAINER */
+
+.container-custom {
+    max-width: 800px;
+    background: #311e3b;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid #422a50;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #58056f;
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #f8fafc;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #0ed9c1;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* IMAGEM */
+
+#profile-image-container {
+    margin-top: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img {
+    width: 170px;
+    height: 170px;
+
+    object-fit: cover;
+
+    border-radius: 20%;
+
+    border: 3px solid #0ed9c1;
+
+    transition: 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+
+    box-shadow: 0 0 20px rgba(14, 217, 193, 0.5);
+}
+
+/* SECTIONS */
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #0ed9c1;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #d1d5db;
+    font-size: 1.05rem;
+}
+
+p strong {
+    color: #ffffff;
+}
+
+/* CARDS */
+
+.info-card {
+    background: #111827;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    border-left: 4px solid #0ed9c1;
+
+    margin-top: 10px;
+}
+
+.info-card h3 {
+    color: #f1f5f9;
+    font-size: 1.15rem;
+    margin-bottom: 5px;
+}
+
+.institution {
+    color: #0ed9c1;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.time-tag {
+    display: inline-block;
+
+    background: #374151;
+
+    color: #0ed9c1;
+
+    padding: 2px 8px;
+
+    border-radius: 4px;
+
+    font-size: 0.85rem;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+
+a {
+    color: #0ed9c1;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #ffffff;
+}
